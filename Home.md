@@ -114,3 +114,9 @@ Error flow 4.2: Invalid tag
 1. Server validates account successfully.
 1. Server fails to validate tag.
 1. 404/Not Found returned.
+
+## Design
+
+### UML
+
+![latest dev uml](https://github.com/mwhicks-dev/webedit/blob/dev/docs/uml.png?raw=true)
