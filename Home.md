@@ -120,3 +120,13 @@ Error flow 4.2: Invalid tag
 ### UML
 
 ![latest dev uml](https://github.com/mwhicks-dev/webedit/blob/dev/docs/uml.png?raw=true)
+
+### REST
+
+|Method|Path|Authorization|Input|Output|
+|---|---|---|---|---|
+|POST|/webmd/{tag}|PyAcct token|TextDto|None|
+|GET|/webmd/{tag}/md|None|None|TextDto|
+|GET|/webmd/{tag}/html|None|None|TextDto|
+|PUT|/webmd/{tag}|PyAcct token|TextDto|None|
+|DELETE|/webmd/{tag}|PyAcct token|None|None|
